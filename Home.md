@@ -1,9 +1,9 @@
 WALLE-AI
 
 Members:
-Amit Dahal
-Anthony Quan
-Harry Aujla
-Jeremiah Cote 
+Amit Dahal, 
+Anthony Quan, 
+Harry Aujla, 
+Jeremiah Cote, 
 
 
