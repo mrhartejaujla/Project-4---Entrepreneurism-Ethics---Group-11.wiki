@@ -1,2 +1,9 @@
-Welcome to the Project-4---Entrepreneurism-Ethics---Group-11 wiki!
+WALLE-AI
+
+Members:
+Amit Dahal
+Anthony Quan
+Harry Aujla
+Jeremiah Cote 
+
 
