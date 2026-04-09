@@ -1,4 +1,4 @@
-WALLE-AI
+### **WALLE-AI**
 
 Members:
 Amit Dahal, 
