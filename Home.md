@@ -4,6 +4,6 @@ Members:
 Amit Dahal, 
 Anthony Quan, 
 Harry Aujla, 
-Jeremiah Cote, 
+Jeremiah Cote
 
 
