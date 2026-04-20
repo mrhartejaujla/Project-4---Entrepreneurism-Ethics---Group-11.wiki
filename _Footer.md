@@ -1,1 +1,0 @@
-### **Project Proposal: [Item 1](https://github.com/haujla2k3/Project-4---Entrepreneurism-Ethics---Group-11/blob/main/Project%204%20Group%2011%20(1).pdf)**
