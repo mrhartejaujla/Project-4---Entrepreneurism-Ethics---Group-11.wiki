@@ -1,1 +1,1 @@
-[Item 1](https://github.com/mrhartejaujla/Project-4---Entrepreneurism-Ethics---Group-11/blob/main/Item.1.pdf)
+[Item 1 Ethical Business Plan](https://github.com/mrhartejaujla/Project-4---Entrepreneurism-Ethics---Group-11/blob/main/Item.1.pdf)
