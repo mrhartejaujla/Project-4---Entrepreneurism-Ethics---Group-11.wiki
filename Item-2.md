@@ -1,1 +1,1 @@
-[Item 2.pdf](https://github.com/user-attachments/files/26909221/Item.2.pdf)
+[Item 2](https://github.com/mrhartejaujla/Project-4---Entrepreneurism-Ethics---Group-11/blob/main/Item.2.pdf)
